@@ -1,0 +1,4 @@
+Difference between PUT & PATCH:
+PUT: Replaces the entire resource. All fields must be provided.
+
+PATCH: Partially updates the resource. Only provide fields you want to change.
